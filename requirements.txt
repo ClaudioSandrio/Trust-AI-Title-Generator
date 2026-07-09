@@ -1,0 +1,10 @@
+transformers
+datasets
+torch
+evaluate
+pandas
+matplotlib
+sentence-transformers
+scikit-learn
+sentencepiece
+accelerate
