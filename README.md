@@ -43,7 +43,3 @@ src/evaluate_reproducibility.py
 src/improve_trust.py
 src/create_dataset.py
 ```
-
-## Notes
-
-If you want this repository to be publicly shareable, add only sanitized sample data or instructions for how others can recreate the private files locally.
